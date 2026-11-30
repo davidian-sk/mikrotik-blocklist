@@ -109,7 +109,6 @@ add list=davidian-sk-blocklist-out address=31.43.185.0/24
 add list=davidian-sk-blocklist-out address=31.56.19.0/24
 add list=davidian-sk-blocklist-out address=31.56.21.230/32
 add list=davidian-sk-blocklist-out address=31.56.52.0/23
-add list=davidian-sk-blocklist-out address=31.57.37.0/24
 add list=davidian-sk-blocklist-out address=31.57.61.223/32
 add list=davidian-sk-blocklist-out address=31.57.184.0/23
 add list=davidian-sk-blocklist-out address=31.58.179.200/32
