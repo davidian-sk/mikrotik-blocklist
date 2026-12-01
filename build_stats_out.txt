@@ -1,11 +1,11 @@
 configured_sources=3
 sources_processed=3
 sources_failed=0
-raw_lines=2347
-clean_lines=2346
-cidr_ranges=2222
-previous_cidr_ranges=2210
-compression_ratio_percent=94.71
+raw_lines=2338
+clean_lines=2337
+cidr_ranges=2213
+previous_cidr_ranges=2222
+compression_ratio_percent=94.69
 invalid_lines_skipped=0
 too_broad_threshold_min_prefixlen=16
 too_broad_cidrs_detected=11
