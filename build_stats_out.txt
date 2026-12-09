@@ -1,9 +1,9 @@
 configured_sources=3
 sources_processed=3
 sources_failed=0
-raw_lines=3360
-clean_lines=3359
-cidr_ranges=3226
+raw_lines=3359
+clean_lines=3358
+cidr_ranges=3225
 previous_cidr_ranges=3226
 compression_ratio_percent=96.04
 invalid_lines_skipped=0

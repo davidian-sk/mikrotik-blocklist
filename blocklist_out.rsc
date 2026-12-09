@@ -2243,7 +2243,6 @@ add list=davidian-sk-blocklist-out address=185.30.160.0/23
 add list=davidian-sk-blocklist-out address=185.30.168.0/22
 add list=davidian-sk-blocklist-out address=185.34.147.0/24
 add list=davidian-sk-blocklist-out address=185.36.80.0/22
-add list=davidian-sk-blocklist-out address=185.37.195.0/24
 add list=davidian-sk-blocklist-out address=185.42.21.94/32
 add list=davidian-sk-blocklist-out address=185.42.164.0/24
 add list=davidian-sk-blocklist-out address=185.56.83.0/24
