@@ -1,10 +1,10 @@
 configured_sources=5
 sources_processed=5
 sources_failed=0
-raw_lines=18150
-clean_lines=18097
-cidr_ranges=12654
-previous_cidr_ranges=12649
+raw_lines=18161
+clean_lines=18109
+cidr_ranges=12661
+previous_cidr_ranges=12654
 compression_ratio_percent=69.92
 invalid_lines_skipped=0
 too_broad_threshold_min_prefixlen=16
