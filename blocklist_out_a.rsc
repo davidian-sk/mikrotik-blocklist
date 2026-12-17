@@ -174,6 +174,7 @@ add list=davidian-sk-blocklist-out_a address=31.6.1.249/32
 add list=davidian-sk-blocklist-out_a address=31.40.204.0/24
 add list=davidian-sk-blocklist-out_a address=31.43.185.0/24
 add list=davidian-sk-blocklist-out_a address=31.56.52.0/23
+add list=davidian-sk-blocklist-out_a address=31.56.54.0/24
 add list=davidian-sk-blocklist-out_a address=31.57.61.223/32
 add list=davidian-sk-blocklist-out_a address=31.57.184.0/23
 add list=davidian-sk-blocklist-out_a address=31.59.155.16/32
