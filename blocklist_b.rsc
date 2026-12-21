@@ -103,7 +103,6 @@ add list=davidian-sk-blocklist_b address=5.202.196.191/32
 add list=davidian-sk-blocklist_b address=5.226.140.10/32
 add list=davidian-sk-blocklist_b address=5.226.140.28/32
 add list=davidian-sk-blocklist_b address=5.226.140.57/32
-add list=davidian-sk-blocklist_b address=5.226.140.72/32
 add list=davidian-sk-blocklist_b address=5.226.140.77/32
 add list=davidian-sk-blocklist_b address=5.230.201.0/24
 add list=davidian-sk-blocklist_b address=5.231.63.0/24
@@ -114,7 +113,6 @@ add list=davidian-sk-blocklist_b address=5.255.103.55/32
 add list=davidian-sk-blocklist_b address=5.255.104.202/32
 add list=davidian-sk-blocklist_b address=5.255.110.120/32
 add list=davidian-sk-blocklist_b address=5.255.111.52/32
-add list=davidian-sk-blocklist_b address=5.255.113.177/32
 add list=davidian-sk-blocklist_b address=5.255.115.58/32
 add list=davidian-sk-blocklist_b address=5.255.117.56/32
 add list=davidian-sk-blocklist_b address=5.255.117.127/32
@@ -173,6 +171,7 @@ add list=davidian-sk-blocklist_b address=14.39.98.42/32
 add list=davidian-sk-blocklist_b address=14.46.58.104/32
 add list=davidian-sk-blocklist_b address=14.46.87.209/32
 add list=davidian-sk-blocklist_b address=14.47.3.217/32
+add list=davidian-sk-blocklist_b address=14.47.3.221/32
 add list=davidian-sk-blocklist_b address=14.48.112.8/32
 add list=davidian-sk-blocklist_b address=14.48.240.75/32
 add list=davidian-sk-blocklist_b address=14.48.251.107/32
@@ -213,13 +212,11 @@ add list=davidian-sk-blocklist_b address=14.225.174.232/32
 add list=davidian-sk-blocklist_b address=14.231.209.207/32
 add list=davidian-sk-blocklist_b address=15.235.62.54/32
 add list=davidian-sk-blocklist_b address=15.235.162.57/32
-add list=davidian-sk-blocklist_b address=15.235.166.18/32
 add list=davidian-sk-blocklist_b address=15.235.193.26/32
 add list=davidian-sk-blocklist_b address=18.145.248.29/32
 add list=davidian-sk-blocklist_b address=18.220.161.95/32
 add list=davidian-sk-blocklist_b address=18.220.214.226/32
 add list=davidian-sk-blocklist_b address=18.233.221.210/32
-add list=davidian-sk-blocklist_b address=18.235.232.81/32
 add list=davidian-sk-blocklist_b address=19.200.0.0/16
 add list=davidian-sk-blocklist_b address=20.2.89.114/32
 add list=davidian-sk-blocklist_b address=20.3.253.156/32
@@ -392,6 +389,7 @@ add list=davidian-sk-blocklist_b address=31.13.190.2/32
 add list=davidian-sk-blocklist_b address=31.14.254.3/32
 add list=davidian-sk-blocklist_b address=31.14.254.13/32
 add list=davidian-sk-blocklist_b address=31.14.254.26/32
+add list=davidian-sk-blocklist_b address=31.14.254.81/32
 add list=davidian-sk-blocklist_b address=31.14.254.85/32
 add list=davidian-sk-blocklist_b address=31.14.254.94/32
 add list=davidian-sk-blocklist_b address=31.14.254.107/32
@@ -622,7 +620,6 @@ add list=davidian-sk-blocklist_b address=35.204.157.49/32
 add list=davidian-sk-blocklist_b address=35.204.166.221/32
 add list=davidian-sk-blocklist_b address=35.204.172.6/32
 add list=davidian-sk-blocklist_b address=35.204.190.106/32
-add list=davidian-sk-blocklist_b address=35.204.197.107/32
 add list=davidian-sk-blocklist_b address=35.204.200.243/32
 add list=davidian-sk-blocklist_b address=35.206.68.172/32
 add list=davidian-sk-blocklist_b address=35.206.83.29/32
@@ -663,6 +660,7 @@ add list=davidian-sk-blocklist_b address=35.208.52.230/32
 add list=davidian-sk-blocklist_b address=35.208.59.167/32
 add list=davidian-sk-blocklist_b address=35.208.69.92/32
 add list=davidian-sk-blocklist_b address=35.208.70.207/32
+add list=davidian-sk-blocklist_b address=35.208.75.154/32
 add list=davidian-sk-blocklist_b address=35.208.83.128/32
 add list=davidian-sk-blocklist_b address=35.208.95.165/32
 add list=davidian-sk-blocklist_b address=35.208.119.103/32
@@ -674,6 +672,7 @@ add list=davidian-sk-blocklist_b address=35.208.150.1/32
 add list=davidian-sk-blocklist_b address=35.208.171.33/32
 add list=davidian-sk-blocklist_b address=35.208.173.157/32
 add list=davidian-sk-blocklist_b address=35.208.176.40/32
+add list=davidian-sk-blocklist_b address=35.208.181.223/32
 add list=davidian-sk-blocklist_b address=35.208.186.116/32
 add list=davidian-sk-blocklist_b address=35.208.189.127/32
 add list=davidian-sk-blocklist_b address=35.208.190.159/32
@@ -704,6 +703,7 @@ add list=davidian-sk-blocklist_b address=35.209.97.98/32
 add list=davidian-sk-blocklist_b address=35.209.99.100/32
 add list=davidian-sk-blocklist_b address=35.209.111.229/32
 add list=davidian-sk-blocklist_b address=35.209.117.117/32
+add list=davidian-sk-blocklist_b address=35.209.118.235/32
 add list=davidian-sk-blocklist_b address=35.209.126.113/32
 add list=davidian-sk-blocklist_b address=35.209.132.111/32
 add list=davidian-sk-blocklist_b address=35.209.149.107/32
@@ -981,6 +981,7 @@ add list=davidian-sk-blocklist_b address=37.228.129.189/32
 add list=davidian-sk-blocklist_b address=37.228.129.241/32
 add list=davidian-sk-blocklist_b address=38.22.170.10/32
 add list=davidian-sk-blocklist_b address=38.25.50.48/32
+add list=davidian-sk-blocklist_b address=38.52.148.18/32
 add list=davidian-sk-blocklist_b address=38.54.96.172/32
 add list=davidian-sk-blocklist_b address=38.76.162.149/32
 add list=davidian-sk-blocklist_b address=38.107.120.0/21
@@ -1017,6 +1018,7 @@ add list=davidian-sk-blocklist_b address=39.100.77.72/32
 add list=davidian-sk-blocklist_b address=39.100.77.193/32
 add list=davidian-sk-blocklist_b address=39.100.78.231/32
 add list=davidian-sk-blocklist_b address=39.100.79.66/32
+add list=davidian-sk-blocklist_b address=39.100.79.113/32
 add list=davidian-sk-blocklist_b address=39.100.79.170/32
 add list=davidian-sk-blocklist_b address=39.100.80.76/32
 add list=davidian-sk-blocklist_b address=39.100.80.129/32
@@ -1040,6 +1042,7 @@ add list=davidian-sk-blocklist_b address=39.100.83.246/32
 add list=davidian-sk-blocklist_b address=39.100.84.10/32
 add list=davidian-sk-blocklist_b address=39.100.84.88/32
 add list=davidian-sk-blocklist_b address=39.100.84.92/32
+add list=davidian-sk-blocklist_b address=39.100.84.116/32
 add list=davidian-sk-blocklist_b address=39.100.84.178/32
 add list=davidian-sk-blocklist_b address=39.100.84.181/32
 add list=davidian-sk-blocklist_b address=39.100.85.23/32
@@ -1096,6 +1099,7 @@ add list=davidian-sk-blocklist_b address=41.111.227.10/32
 add list=davidian-sk-blocklist_b address=41.111.227.78/32
 add list=davidian-sk-blocklist_b address=41.128.181.196/32
 add list=davidian-sk-blocklist_b address=41.128.181.199/32
+add list=davidian-sk-blocklist_b address=41.138.50.127/32
 add list=davidian-sk-blocklist_b address=41.138.192.0/18
 add list=davidian-sk-blocklist_b address=41.139.18.141/32
 add list=davidian-sk-blocklist_b address=41.142.42.198/32
@@ -1107,7 +1111,6 @@ add list=davidian-sk-blocklist_b address=41.196.0.221/32
 add list=davidian-sk-blocklist_b address=41.203.213.8/32
 add list=davidian-sk-blocklist_b address=41.204.63.118/32
 add list=davidian-sk-blocklist_b address=41.205.88.70/32
-add list=davidian-sk-blocklist_b address=41.207.250.242/32
 add list=davidian-sk-blocklist_b address=41.208.144.11/32
 add list=davidian-sk-blocklist_b address=41.208.147.131/32
 add list=davidian-sk-blocklist_b address=41.210.131.212/32
@@ -1670,7 +1673,6 @@ add list=davidian-sk-blocklist_b address=43.254.13.0/24
 add list=davidian-sk-blocklist_b address=43.254.15.0/24
 add list=davidian-sk-blocklist_b address=44.241.206.157/32
 add list=davidian-sk-blocklist_b address=44.243.133.4/32
-add list=davidian-sk-blocklist_b address=45.3.32.33/32
 add list=davidian-sk-blocklist_b address=45.3.32.107/32
 add list=davidian-sk-blocklist_b address=45.3.32.111/32
 add list=davidian-sk-blocklist_b address=45.3.32.250/32
@@ -1682,6 +1684,7 @@ add list=davidian-sk-blocklist_b address=45.3.34.85/32
 add list=davidian-sk-blocklist_b address=45.3.34.175/32
 add list=davidian-sk-blocklist_b address=45.3.35.172/32
 add list=davidian-sk-blocklist_b address=45.3.35.178/32
+add list=davidian-sk-blocklist_b address=45.3.35.226/32
 add list=davidian-sk-blocklist_b address=45.3.36.30/32
 add list=davidian-sk-blocklist_b address=45.3.36.48/32
 add list=davidian-sk-blocklist_b address=45.3.36.94/32
@@ -1691,6 +1694,7 @@ add list=davidian-sk-blocklist_b address=45.3.36.236/32
 add list=davidian-sk-blocklist_b address=45.3.37.50/32
 add list=davidian-sk-blocklist_b address=45.3.37.56/32
 add list=davidian-sk-blocklist_b address=45.3.37.70/32
+add list=davidian-sk-blocklist_b address=45.3.37.100/32
 add list=davidian-sk-blocklist_b address=45.3.38.38/32
 add list=davidian-sk-blocklist_b address=45.3.38.224/32
 add list=davidian-sk-blocklist_b address=45.3.40.4/32
@@ -1705,13 +1709,13 @@ add list=davidian-sk-blocklist_b address=45.3.50.57/32
 add list=davidian-sk-blocklist_b address=45.3.50.60/32
 add list=davidian-sk-blocklist_b address=45.3.50.106/32
 add list=davidian-sk-blocklist_b address=45.3.50.150/32
+add list=davidian-sk-blocklist_b address=45.3.53.125/32
 add list=davidian-sk-blocklist_b address=45.3.62.0/24
 add list=davidian-sk-blocklist_b address=45.5.155.235/32
 add list=davidian-sk-blocklist_b address=45.7.230.195/32
 add list=davidian-sk-blocklist_b address=45.7.230.210/32
 add list=davidian-sk-blocklist_b address=45.7.231.221/32
 add list=davidian-sk-blocklist_b address=45.8.17.73/32
-add list=davidian-sk-blocklist_b address=45.8.17.103/32
 add list=davidian-sk-blocklist_b address=45.8.17.192/32
 add list=davidian-sk-blocklist_b address=45.8.19.1/32
 add list=davidian-sk-blocklist_b address=45.8.19.6/32
@@ -2250,7 +2254,7 @@ add list=davidian-sk-blocklist_b address=45.131.193.224/30
 add list=davidian-sk-blocklist_b address=45.131.194.71/32
 add list=davidian-sk-blocklist_b address=45.131.194.89/32
 add list=davidian-sk-blocklist_b address=45.131.194.100/32
-add list=davidian-sk-blocklist_b address=45.131.194.106/31
+add list=davidian-sk-blocklist_b address=45.131.194.106/32
 add list=davidian-sk-blocklist_b address=45.131.194.119/32
 add list=davidian-sk-blocklist_b address=45.131.194.139/32
 add list=davidian-sk-blocklist_b address=45.131.194.144/31
@@ -2322,16 +2326,9 @@ add list=davidian-sk-blocklist_b address=45.131.195.246/32
 add list=davidian-sk-blocklist_b address=45.131.195.253/32
 add list=davidian-sk-blocklist_b address=45.132.115.38/32
 add list=davidian-sk-blocklist_b address=45.132.115.45/32
-add list=davidian-sk-blocklist_b address=45.132.115.66/32
-add list=davidian-sk-blocklist_b address=45.132.115.70/32
-add list=davidian-sk-blocklist_b address=45.132.115.72/31
-add list=davidian-sk-blocklist_b address=45.132.115.115/32
+add list=davidian-sk-blocklist_b address=45.132.115.72/32
 add list=davidian-sk-blocklist_b address=45.132.115.118/32
-add list=davidian-sk-blocklist_b address=45.132.115.120/31
-add list=davidian-sk-blocklist_b address=45.132.115.134/32
-add list=davidian-sk-blocklist_b address=45.132.115.136/31
-add list=davidian-sk-blocklist_b address=45.132.115.138/32
-add list=davidian-sk-blocklist_b address=45.132.115.141/32
+add list=davidian-sk-blocklist_b address=45.132.115.120/32
 add list=davidian-sk-blocklist_b address=45.132.115.152/32
 add list=davidian-sk-blocklist_b address=45.132.115.206/32
 add list=davidian-sk-blocklist_b address=45.132.115.234/32
@@ -2559,6 +2556,7 @@ add list=davidian-sk-blocklist_b address=45.197.176.0/22
 add list=davidian-sk-blocklist_b address=45.198.224.0/24
 add list=davidian-sk-blocklist_b address=45.203.216.0/22
 add list=davidian-sk-blocklist_b address=45.221.67.0/24
+add list=davidian-sk-blocklist_b address=45.221.116.0/22
 add list=davidian-sk-blocklist_b address=45.225.135.0/24
 add list=davidian-sk-blocklist_b address=45.227.253.15/32
 add list=davidian-sk-blocklist_b address=45.227.254.130/32
@@ -2646,6 +2644,7 @@ add list=davidian-sk-blocklist_b address=47.94.136.50/32
 add list=davidian-sk-blocklist_b address=47.94.137.3/32
 add list=davidian-sk-blocklist_b address=47.94.138.70/32
 add list=davidian-sk-blocklist_b address=47.94.165.91/32
+add list=davidian-sk-blocklist_b address=47.94.174.138/32
 add list=davidian-sk-blocklist_b address=47.94.210.24/32
 add list=davidian-sk-blocklist_b address=47.94.213.237/32
 add list=davidian-sk-blocklist_b address=47.94.218.130/32
@@ -2659,19 +2658,24 @@ add list=davidian-sk-blocklist_b address=47.95.193.120/32
 add list=davidian-sk-blocklist_b address=47.95.194.74/32
 add list=davidian-sk-blocklist_b address=47.95.194.152/32
 add list=davidian-sk-blocklist_b address=47.95.194.193/32
+add list=davidian-sk-blocklist_b address=47.95.194.217/32
 add list=davidian-sk-blocklist_b address=47.95.195.112/32
 add list=davidian-sk-blocklist_b address=47.95.195.137/32
+add list=davidian-sk-blocklist_b address=47.95.196.39/32
 add list=davidian-sk-blocklist_b address=47.95.196.41/32
 add list=davidian-sk-blocklist_b address=47.95.196.42/32
 add list=davidian-sk-blocklist_b address=47.95.196.164/32
 add list=davidian-sk-blocklist_b address=47.95.197.30/32
+add list=davidian-sk-blocklist_b address=47.95.197.96/32
 add list=davidian-sk-blocklist_b address=47.95.198.175/32
 add list=davidian-sk-blocklist_b address=47.95.198.220/32
 add list=davidian-sk-blocklist_b address=47.95.198.252/32
 add list=davidian-sk-blocklist_b address=47.95.199.14/32
 add list=davidian-sk-blocklist_b address=47.95.199.109/32
 add list=davidian-sk-blocklist_b address=47.95.199.141/32
+add list=davidian-sk-blocklist_b address=47.95.199.145/32
 add list=davidian-sk-blocklist_b address=47.95.199.181/32
+add list=davidian-sk-blocklist_b address=47.95.199.236/32
 add list=davidian-sk-blocklist_b address=47.95.200.88/32
 add list=davidian-sk-blocklist_b address=47.95.200.211/32
 add list=davidian-sk-blocklist_b address=47.95.201.66/32
@@ -2679,6 +2683,8 @@ add list=davidian-sk-blocklist_b address=47.95.201.70/32
 add list=davidian-sk-blocklist_b address=47.95.201.137/32
 add list=davidian-sk-blocklist_b address=47.95.201.222/32
 add list=davidian-sk-blocklist_b address=47.95.201.233/32
+add list=davidian-sk-blocklist_b address=47.95.202.29/32
+add list=davidian-sk-blocklist_b address=47.95.202.52/32
 add list=davidian-sk-blocklist_b address=47.95.202.156/32
 add list=davidian-sk-blocklist_b address=47.95.202.159/32
 add list=davidian-sk-blocklist_b address=47.95.202.163/32
@@ -2693,10 +2699,12 @@ add list=davidian-sk-blocklist_b address=47.95.204.180/32
 add list=davidian-sk-blocklist_b address=47.95.204.183/32
 add list=davidian-sk-blocklist_b address=47.95.204.194/32
 add list=davidian-sk-blocklist_b address=47.95.205.8/32
+add list=davidian-sk-blocklist_b address=47.95.205.12/32
 add list=davidian-sk-blocklist_b address=47.95.205.23/32
 add list=davidian-sk-blocklist_b address=47.95.205.47/32
 add list=davidian-sk-blocklist_b address=47.95.205.76/32
 add list=davidian-sk-blocklist_b address=47.95.205.114/32
+add list=davidian-sk-blocklist_b address=47.95.205.135/32
 add list=davidian-sk-blocklist_b address=47.95.205.172/32
 add list=davidian-sk-blocklist_b address=47.95.205.214/32
 add list=davidian-sk-blocklist_b address=47.95.205.253/32
@@ -2732,6 +2740,7 @@ add list=davidian-sk-blocklist_b address=47.95.210.0/32
 add list=davidian-sk-blocklist_b address=47.95.210.100/32
 add list=davidian-sk-blocklist_b address=47.95.210.106/32
 add list=davidian-sk-blocklist_b address=47.95.210.158/32
+add list=davidian-sk-blocklist_b address=47.95.210.171/32
 add list=davidian-sk-blocklist_b address=47.95.210.228/32
 add list=davidian-sk-blocklist_b address=47.95.210.236/32
 add list=davidian-sk-blocklist_b address=47.95.210.252/32
@@ -2740,6 +2749,7 @@ add list=davidian-sk-blocklist_b address=47.95.211.126/32
 add list=davidian-sk-blocklist_b address=47.95.211.153/32
 add list=davidian-sk-blocklist_b address=47.95.211.160/31
 add list=davidian-sk-blocklist_b address=47.95.211.163/32
+add list=davidian-sk-blocklist_b address=47.95.211.220/32
 add list=davidian-sk-blocklist_b address=47.95.211.222/32
 add list=davidian-sk-blocklist_b address=47.95.211.230/32
 add list=davidian-sk-blocklist_b address=47.95.212.22/32
@@ -2798,7 +2808,6 @@ add list=davidian-sk-blocklist_b address=47.109.63.110/32
 add list=davidian-sk-blocklist_b address=47.109.91.215/32
 add list=davidian-sk-blocklist_b address=47.112.104.79/32
 add list=davidian-sk-blocklist_b address=47.128.28.20/32
-add list=davidian-sk-blocklist_b address=47.128.28.139/32
 add list=davidian-sk-blocklist_b address=47.128.28.147/32
 add list=davidian-sk-blocklist_b address=47.128.28.151/32
 add list=davidian-sk-blocklist_b address=47.128.28.165/32
@@ -2911,6 +2920,7 @@ add list=davidian-sk-blocklist_b address=49.124.149.50/32
 add list=davidian-sk-blocklist_b address=49.124.149.213/32
 add list=davidian-sk-blocklist_b address=49.124.151.17/32
 add list=davidian-sk-blocklist_b address=49.124.151.21/32
+add list=davidian-sk-blocklist_b address=49.124.151.52/32
 add list=davidian-sk-blocklist_b address=49.124.152.142/32
 add list=davidian-sk-blocklist_b address=49.124.152.226/32
 add list=davidian-sk-blocklist_b address=49.124.153.3/32
@@ -2929,6 +2939,7 @@ add list=davidian-sk-blocklist_b address=49.238.64.0/18
 add list=davidian-sk-blocklist_b address=49.246.3.236/32
 add list=davidian-sk-blocklist_b address=49.248.223.6/32
 add list=davidian-sk-blocklist_b address=50.3.137.165/32
+add list=davidian-sk-blocklist_b address=50.6.7.235/32
 add list=davidian-sk-blocklist_b address=50.6.20.66/32
 add list=davidian-sk-blocklist_b address=50.6.20.133/32
 add list=davidian-sk-blocklist_b address=50.6.22.217/32
@@ -3150,10 +3161,11 @@ add list=davidian-sk-blocklist_b address=52.112.103.72/32
 add list=davidian-sk-blocklist_b address=52.112.103.76/32
 add list=davidian-sk-blocklist_b address=52.112.103.112/32
 add list=davidian-sk-blocklist_b address=52.123.145.90/32
-add list=davidian-sk-blocklist_b address=52.125.141.16/32
 add list=davidian-sk-blocklist_b address=52.125.141.22/32
 add list=davidian-sk-blocklist_b address=52.125.141.24/32
 add list=davidian-sk-blocklist_b address=52.125.141.28/32
+add list=davidian-sk-blocklist_b address=52.128.228.0/24
+add list=davidian-sk-blocklist_b address=52.128.230.0/24
 add list=davidian-sk-blocklist_b address=52.140.76.154/32
 add list=davidian-sk-blocklist_b address=52.172.177.191/32
 add list=davidian-sk-blocklist_b address=52.173.67.116/32
@@ -3667,7 +3679,6 @@ add list=davidian-sk-blocklist_b address=66.170.6.170/32
 add list=davidian-sk-blocklist_b address=66.175.208.166/32
 add list=davidian-sk-blocklist_b address=66.175.211.202/32
 add list=davidian-sk-blocklist_b address=66.175.213.4/32
-add list=davidian-sk-blocklist_b address=66.187.7.97/32
 add list=davidian-sk-blocklist_b address=66.198.225.0/24
 add list=davidian-sk-blocklist_b address=66.220.242.222/32
 add list=davidian-sk-blocklist_b address=66.228.34.203/32
@@ -3733,7 +3744,6 @@ add list=davidian-sk-blocklist_b address=69.164.217.74/32
 add list=davidian-sk-blocklist_b address=69.164.217.245/32
 add list=davidian-sk-blocklist_b address=69.164.244.53/32
 add list=davidian-sk-blocklist_b address=69.165.0.0/20
-add list=davidian-sk-blocklist_b address=69.165.67.147/32
 add list=davidian-sk-blocklist_b address=69.165.67.149/32
 add list=davidian-sk-blocklist_b address=69.165.67.172/32
 add list=davidian-sk-blocklist_b address=69.165.67.174/32
@@ -3759,6 +3769,7 @@ add list=davidian-sk-blocklist_b address=71.6.199.65/32
 add list=davidian-sk-blocklist_b address=71.6.199.87/32
 add list=davidian-sk-blocklist_b address=71.6.239.88/32
 add list=davidian-sk-blocklist_b address=71.6.239.108/32
+add list=davidian-sk-blocklist_b address=71.6.239.145/32
 add list=davidian-sk-blocklist_b address=71.6.242.25/32
 add list=davidian-sk-blocklist_b address=71.6.242.35/32
 add list=davidian-sk-blocklist_b address=71.6.242.36/32
@@ -4168,6 +4179,7 @@ add list=davidian-sk-blocklist_b address=83.98.196.175/32
 add list=davidian-sk-blocklist_b address=83.99.206.102/32
 add list=davidian-sk-blocklist_b address=83.99.206.104/32
 add list=davidian-sk-blocklist_b address=83.99.206.236/32
+add list=davidian-sk-blocklist_b address=83.99.206.246/32
 add list=davidian-sk-blocklist_b address=83.110.101.60/32
 add list=davidian-sk-blocklist_b address=83.110.148.199/32
 add list=davidian-sk-blocklist_b address=83.139.46.228/32
@@ -4207,6 +4219,8 @@ add list=davidian-sk-blocklist_b address=84.233.212.79/32
 add list=davidian-sk-blocklist_b address=84.239.46.144/32
 add list=davidian-sk-blocklist_b address=84.247.131.66/32
 add list=davidian-sk-blocklist_b address=84.247.181.144/32
+add list=davidian-sk-blocklist_b address=85.8.130.50/32
+add list=davidian-sk-blocklist_b address=85.8.130.67/32
 add list=davidian-sk-blocklist_b address=85.8.130.69/32
 add list=davidian-sk-blocklist_b address=85.8.130.70/31
 add list=davidian-sk-blocklist_b address=85.8.130.77/32
@@ -4425,7 +4439,6 @@ add list=davidian-sk-blocklist_b address=85.217.140.255/32
 add list=davidian-sk-blocklist_b address=85.234.8.116/32
 add list=davidian-sk-blocklist_b address=85.239.144.0/24
 add list=davidian-sk-blocklist_b address=85.239.147.0/24
-add list=davidian-sk-blocklist_b address=85.249.7.100/32
 add list=davidian-sk-blocklist_b address=86.38.98.14/32
 add list=davidian-sk-blocklist_b address=86.38.98.32/32
 add list=davidian-sk-blocklist_b address=86.38.98.52/32
@@ -4460,6 +4473,7 @@ add list=davidian-sk-blocklist_b address=86.107.194.0/23
 add list=davidian-sk-blocklist_b address=86.110.217.98/32
 add list=davidian-sk-blocklist_b address=86.111.228.0/24
 add list=davidian-sk-blocklist_b address=87.76.204.248/32
+add list=davidian-sk-blocklist_b address=87.83.207.0/24
 add list=davidian-sk-blocklist_b address=87.103.126.54/32
 add list=davidian-sk-blocklist_b address=87.103.175.140/32
 add list=davidian-sk-blocklist_b address=87.103.196.161/32
@@ -4523,8 +4537,7 @@ add list=davidian-sk-blocklist_b address=89.21.67.159/32
 add list=davidian-sk-blocklist_b address=89.21.67.160/30
 add list=davidian-sk-blocklist_b address=89.21.67.164/31
 add list=davidian-sk-blocklist_b address=89.21.67.166/32
-add list=davidian-sk-blocklist_b address=89.21.67.168/32
-add list=davidian-sk-blocklist_b address=89.21.67.170/31
+add list=davidian-sk-blocklist_b address=89.21.67.168/30
 add list=davidian-sk-blocklist_b address=89.21.67.173/32
 add list=davidian-sk-blocklist_b address=89.21.67.175/32
 add list=davidian-sk-blocklist_b address=89.21.67.178/32
@@ -4563,7 +4576,6 @@ add list=davidian-sk-blocklist_b address=89.40.209.0/24
 add list=davidian-sk-blocklist_b address=89.41.50.0/23
 add list=davidian-sk-blocklist_b address=89.43.50.0/24
 add list=davidian-sk-blocklist_b address=89.43.132.226/32
-add list=davidian-sk-blocklist_b address=89.43.132.238/32
 add list=davidian-sk-blocklist_b address=89.43.132.246/32
 add list=davidian-sk-blocklist_b address=89.43.132.250/32
 add list=davidian-sk-blocklist_b address=89.43.133.165/32
@@ -4725,6 +4737,7 @@ add list=davidian-sk-blocklist_b address=91.208.75.156/32
 add list=davidian-sk-blocklist_b address=91.208.75.178/32
 add list=davidian-sk-blocklist_b address=91.208.75.239/32
 add list=davidian-sk-blocklist_b address=91.208.194.40/32
+add list=davidian-sk-blocklist_b address=91.210.146.0/24
 add list=davidian-sk-blocklist_b address=91.214.109.0/24
 add list=davidian-sk-blocklist_b address=91.215.85.0/24
 add list=davidian-sk-blocklist_b address=91.217.249.41/32
@@ -4758,10 +4771,9 @@ add list=davidian-sk-blocklist_b address=91.230.225.2/32
 add list=davidian-sk-blocklist_b address=91.230.225.5/32
 add list=davidian-sk-blocklist_b address=91.230.225.8/32
 add list=davidian-sk-blocklist_b address=91.230.225.18/32
-add list=davidian-sk-blocklist_b address=91.230.225.40/29
-add list=davidian-sk-blocklist_b address=91.230.225.48/30
-add list=davidian-sk-blocklist_b address=91.230.225.52/31
-add list=davidian-sk-blocklist_b address=91.230.225.54/32
+add list=davidian-sk-blocklist_b address=91.230.225.40/31
+add list=davidian-sk-blocklist_b address=91.230.225.42/32
+add list=davidian-sk-blocklist_b address=91.230.225.46/31
 add list=davidian-sk-blocklist_b address=91.230.225.69/32
 add list=davidian-sk-blocklist_b address=91.230.225.70/32
 add list=davidian-sk-blocklist_b address=91.230.225.73/32
@@ -4793,10 +4805,13 @@ add list=davidian-sk-blocklist_b address=91.230.225.178/32
 add list=davidian-sk-blocklist_b address=91.230.225.184/32
 add list=davidian-sk-blocklist_b address=91.230.225.188/32
 add list=davidian-sk-blocklist_b address=91.230.225.191/32
-add list=davidian-sk-blocklist_b address=91.230.225.225/32
 add list=davidian-sk-blocklist_b address=91.230.225.226/31
-add list=davidian-sk-blocklist_b address=91.230.225.228/30
-add list=davidian-sk-blocklist_b address=91.230.225.232/29
+add list=davidian-sk-blocklist_b address=91.230.225.229/32
+add list=davidian-sk-blocklist_b address=91.230.225.230/31
+add list=davidian-sk-blocklist_b address=91.230.225.232/31
+add list=davidian-sk-blocklist_b address=91.230.225.234/32
+add list=davidian-sk-blocklist_b address=91.230.225.236/32
+add list=davidian-sk-blocklist_b address=91.230.225.239/32
 add list=davidian-sk-blocklist_b address=91.231.218.149/32
 add list=davidian-sk-blocklist_b address=91.232.18.0/24
 add list=davidian-sk-blocklist_b address=91.233.0.0/23
@@ -4936,6 +4951,7 @@ add list=davidian-sk-blocklist_b address=94.255.255.26/32
 add list=davidian-sk-blocklist_b address=95.31.209.102/32
 add list=davidian-sk-blocklist_b address=95.56.232.109/32
 add list=davidian-sk-blocklist_b address=95.58.255.251/32
+add list=davidian-sk-blocklist_b address=95.79.57.221/32
 add list=davidian-sk-blocklist_b address=95.79.108.51/32
 add list=davidian-sk-blocklist_b address=95.84.137.185/32
 add list=davidian-sk-blocklist_b address=95.84.191.167/32
@@ -5290,6 +5306,7 @@ add list=davidian-sk-blocklist_b address=103.99.149.67/32
 add list=davidian-sk-blocklist_b address=103.99.196.0/31
 add list=davidian-sk-blocklist_b address=103.99.196.2/32
 add list=davidian-sk-blocklist_b address=103.100.156.0/22
+add list=davidian-sk-blocklist_b address=103.101.85.0/24
 add list=davidian-sk-blocklist_b address=103.102.14.34/32
 add list=davidian-sk-blocklist_b address=103.102.236.0/22
 add list=davidian-sk-blocklist_b address=103.103.245.7/32
@@ -5414,6 +5431,7 @@ add list=davidian-sk-blocklist_b address=103.174.80.40/32
 add list=davidian-sk-blocklist_b address=103.174.130.0/23
 add list=davidian-sk-blocklist_b address=103.175.127.230/32
 add list=davidian-sk-blocklist_b address=103.175.146.252/32
+add list=davidian-sk-blocklist_b address=103.175.225.238/32
 add list=davidian-sk-blocklist_b address=103.176.20.115/32
 add list=davidian-sk-blocklist_b address=103.176.78.162/32
 add list=davidian-sk-blocklist_b address=103.176.160.146/32
@@ -5475,6 +5493,7 @@ add list=davidian-sk-blocklist_b address=103.209.192.0/22
 add list=davidian-sk-blocklist_b address=103.210.22.74/32
 add list=davidian-sk-blocklist_b address=103.211.21.213/32
 add list=davidian-sk-blocklist_b address=103.212.32.0/22
+add list=davidian-sk-blocklist_b address=103.212.98.0/24
 add list=davidian-sk-blocklist_b address=103.213.112.0/32
 add list=davidian-sk-blocklist_b address=103.213.112.10/32
 add list=davidian-sk-blocklist_b address=103.213.112.61/32
@@ -5783,6 +5802,8 @@ add list=davidian-sk-blocklist_b address=104.234.19.152/32
 add list=davidian-sk-blocklist_b address=104.234.32.167/32
 add list=davidian-sk-blocklist_b address=104.234.32.168/32
 add list=davidian-sk-blocklist_b address=104.234.32.170/32
+add list=davidian-sk-blocklist_b address=104.234.32.213/32
+add list=davidian-sk-blocklist_b address=104.234.32.214/32
 add list=davidian-sk-blocklist_b address=104.234.32.219/32
 add list=davidian-sk-blocklist_b address=104.234.32.224/32
 add list=davidian-sk-blocklist_b address=104.234.32.226/32
@@ -6029,6 +6050,7 @@ add list=davidian-sk-blocklist_b address=111.68.64.0/19
 add list=davidian-sk-blocklist_b address=111.68.107.91/32
 add list=davidian-sk-blocklist_b address=111.70.3.122/32
 add list=davidian-sk-blocklist_b address=111.70.7.189/32
+add list=davidian-sk-blocklist_b address=111.70.9.143/32
 add list=davidian-sk-blocklist_b address=111.70.9.235/32
 add list=davidian-sk-blocklist_b address=111.70.11.38/32
 add list=davidian-sk-blocklist_b address=111.70.22.153/32
@@ -6136,7 +6158,8 @@ add list=davidian-sk-blocklist_b address=112.82.218.152/31
 add list=davidian-sk-blocklist_b address=112.82.218.156/31
 add list=davidian-sk-blocklist_b address=112.82.218.161/32
 add list=davidian-sk-blocklist_b address=112.82.218.164/32
-add list=davidian-sk-blocklist_b address=112.82.218.173/32
+add list=davidian-sk-blocklist_b address=112.82.218.166/32
+add list=davidian-sk-blocklist_b address=112.82.218.172/31
 add list=davidian-sk-blocklist_b address=112.82.218.176/30
 add list=davidian-sk-blocklist_b address=112.82.218.181/32
 add list=davidian-sk-blocklist_b address=112.82.218.186/32
@@ -6378,22 +6401,18 @@ add list=davidian-sk-blocklist_b address=116.179.33.10/31
 add list=davidian-sk-blocklist_b address=116.179.33.12/31
 add list=davidian-sk-blocklist_b address=116.179.33.16/32
 add list=davidian-sk-blocklist_b address=116.179.33.18/31
-add list=davidian-sk-blocklist_b address=116.179.33.20/32
 add list=davidian-sk-blocklist_b address=116.179.33.71/32
 add list=davidian-sk-blocklist_b address=116.179.33.78/31
-add list=davidian-sk-blocklist_b address=116.179.33.80/31
+add list=davidian-sk-blocklist_b address=116.179.33.81/32
 add list=davidian-sk-blocklist_b address=116.179.33.83/32
 add list=davidian-sk-blocklist_b address=116.179.33.84/32
 add list=davidian-sk-blocklist_b address=116.179.33.142/31
 add list=davidian-sk-blocklist_b address=116.179.33.144/32
 add list=davidian-sk-blocklist_b address=116.179.33.146/31
-add list=davidian-sk-blocklist_b address=116.179.33.149/32
-add list=davidian-sk-blocklist_b address=116.179.33.199/32
 add list=davidian-sk-blocklist_b address=116.179.33.200/31
 add list=davidian-sk-blocklist_b address=116.179.33.207/32
 add list=davidian-sk-blocklist_b address=116.179.33.208/31
 add list=davidian-sk-blocklist_b address=116.179.33.211/32
-add list=davidian-sk-blocklist_b address=116.179.33.213/32
 add list=davidian-sk-blocklist_b address=116.193.153.212/32
 add list=davidian-sk-blocklist_b address=116.202.33.201/32
 add list=davidian-sk-blocklist_b address=116.202.33.202/31
@@ -7159,7 +7178,6 @@ add list=davidian-sk-blocklist_b address=125.143.244.159/32
 add list=davidian-sk-blocklist_b address=125.143.249.102/32
 add list=davidian-sk-blocklist_b address=125.162.165.165/32
 add list=davidian-sk-blocklist_b address=125.162.167.112/32
-add list=davidian-sk-blocklist_b address=125.209.110.125/32
 add list=davidian-sk-blocklist_b address=125.212.241.131/32
 add list=davidian-sk-blocklist_b address=125.227.174.182/32
 add list=davidian-sk-blocklist_b address=128.1.32.150/32
@@ -7236,7 +7254,6 @@ add list=davidian-sk-blocklist_b address=129.121.147.193/32
 add list=davidian-sk-blocklist_b address=129.121.151.7/32
 add list=davidian-sk-blocklist_b address=129.159.56.14/32
 add list=davidian-sk-blocklist_b address=129.204.116.160/32
-add list=davidian-sk-blocklist_b address=129.205.200.156/32
 add list=davidian-sk-blocklist_b address=129.211.172.249/32
 add list=davidian-sk-blocklist_b address=129.212.209.244/32
 add list=davidian-sk-blocklist_b address=129.212.209.250/32
@@ -7638,7 +7655,6 @@ add list=davidian-sk-blocklist_b address=142.111.152.229/32
 add list=davidian-sk-blocklist_b address=142.111.152.231/32
 add list=davidian-sk-blocklist_b address=142.111.152.234/32
 add list=davidian-sk-blocklist_b address=142.132.195.214/32
-add list=davidian-sk-blocklist_b address=142.147.111.112/32
 add list=davidian-sk-blocklist_b address=143.20.154.71/32
 add list=davidian-sk-blocklist_b address=143.20.166.14/32
 add list=davidian-sk-blocklist_b address=143.92.32.0/19
@@ -7858,7 +7874,6 @@ add list=davidian-sk-blocklist_b address=145.223.130.224/32
 add list=davidian-sk-blocklist_b address=145.223.130.227/32
 add list=davidian-sk-blocklist_b address=145.223.130.231/32
 add list=davidian-sk-blocklist_b address=145.223.130.239/32
-add list=davidian-sk-blocklist_b address=145.223.130.249/32
 add list=davidian-sk-blocklist_b address=145.223.130.250/31
 add list=davidian-sk-blocklist_b address=145.223.131.9/32
 add list=davidian-sk-blocklist_b address=145.223.131.36/32
@@ -8464,6 +8479,7 @@ add list=davidian-sk-blocklist_b address=153.3.233.116/32
 add list=davidian-sk-blocklist_b address=153.14.0.0/16
 add list=davidian-sk-blocklist_b address=153.51.160.0/22
 add list=davidian-sk-blocklist_b address=153.93.0.0/16
+add list=davidian-sk-blocklist_b address=153.117.37.229/32
 add list=davidian-sk-blocklist_b address=153.117.40.224/32
 add list=davidian-sk-blocklist_b address=154.18.197.35/32
 add list=davidian-sk-blocklist_b address=154.23.189.0/24
@@ -8541,6 +8557,7 @@ add list=davidian-sk-blocklist_b address=155.94.150.97/32
 add list=davidian-sk-blocklist_b address=155.94.155.192/32
 add list=davidian-sk-blocklist_b address=155.94.163.175/32
 add list=davidian-sk-blocklist_b address=155.94.203.0/24
+add list=davidian-sk-blocklist_b address=155.103.68.0/22
 add list=davidian-sk-blocklist_b address=155.159.0.0/16
 add list=davidian-sk-blocklist_b address=155.212.17.174/32
 add list=davidian-sk-blocklist_b address=155.212.236.0/24
@@ -9039,7 +9056,6 @@ add list=davidian-sk-blocklist_b address=167.99.107.57/32
 add list=davidian-sk-blocklist_b address=167.158.0.0/16
 add list=davidian-sk-blocklist_b address=167.160.74.135/32
 add list=davidian-sk-blocklist_b address=167.160.76.136/32
-add list=davidian-sk-blocklist_b address=167.160.79.139/32
 add list=davidian-sk-blocklist_b address=167.172.89.248/32
 add list=davidian-sk-blocklist_b address=167.172.148.206/32
 add list=davidian-sk-blocklist_b address=167.185.0.0/16
@@ -9235,6 +9251,7 @@ add list=davidian-sk-blocklist_b address=172.94.0.0/17
 add list=davidian-sk-blocklist_b address=172.98.32.86/32
 add list=davidian-sk-blocklist_b address=172.98.32.95/32
 add list=davidian-sk-blocklist_b address=172.98.32.189/32
+add list=davidian-sk-blocklist_b address=172.98.32.223/32
 add list=davidian-sk-blocklist_b address=172.98.33.100/32
 add list=davidian-sk-blocklist_b address=172.98.33.149/32
 add list=davidian-sk-blocklist_b address=172.98.33.150/31
@@ -9496,6 +9513,7 @@ add list=davidian-sk-blocklist_b address=175.207.225.36/32
 add list=davidian-sk-blocklist_b address=175.207.233.24/32
 add list=davidian-sk-blocklist_b address=175.207.239.76/32
 add list=davidian-sk-blocklist_b address=175.207.254.233/32
+add list=davidian-sk-blocklist_b address=175.209.156.146/32
 add list=davidian-sk-blocklist_b address=175.212.173.17/32
 add list=davidian-sk-blocklist_b address=175.213.137.209/32
 add list=davidian-sk-blocklist_b address=175.225.155.127/32
@@ -9910,7 +9928,7 @@ add list=davidian-sk-blocklist_b address=185.91.69.164/32
 add list=davidian-sk-blocklist_b address=185.91.69.169/32
 add list=davidian-sk-blocklist_b address=185.92.25.4/32
 add list=davidian-sk-blocklist_b address=185.92.25.6/31
-add list=davidian-sk-blocklist_b address=185.92.25.8/31
+add list=davidian-sk-blocklist_b address=185.92.25.8/32
 add list=davidian-sk-blocklist_b address=185.92.25.12/32
 add list=davidian-sk-blocklist_b address=185.92.25.15/32
 add list=davidian-sk-blocklist_b address=185.92.25.16/31
@@ -9924,6 +9942,7 @@ add list=davidian-sk-blocklist_b address=185.92.25.48/31
 add list=davidian-sk-blocklist_b address=185.92.25.51/32
 add list=davidian-sk-blocklist_b address=185.92.25.52/30
 add list=davidian-sk-blocklist_b address=185.92.25.56/32
+add list=davidian-sk-blocklist_b address=185.92.25.58/32
 add list=davidian-sk-blocklist_b address=185.92.25.61/32
 add list=davidian-sk-blocklist_b address=185.92.25.63/32
 add list=davidian-sk-blocklist_b address=185.92.25.64/31
@@ -9939,6 +9958,7 @@ add list=davidian-sk-blocklist_b address=185.92.25.88/30
 add list=davidian-sk-blocklist_b address=185.92.25.92/31
 add list=davidian-sk-blocklist_b address=185.92.25.94/32
 add list=davidian-sk-blocklist_b address=185.92.25.97/32
+add list=davidian-sk-blocklist_b address=185.92.25.112/32
 add list=davidian-sk-blocklist_b address=185.92.25.116/31
 add list=davidian-sk-blocklist_b address=185.92.25.123/32
 add list=davidian-sk-blocklist_b address=185.92.25.129/32
@@ -10065,17 +10085,23 @@ add list=davidian-sk-blocklist_b address=185.191.204.254/32
 add list=davidian-sk-blocklist_b address=185.191.225.130/32
 add list=davidian-sk-blocklist_b address=185.191.239.248/32
 add list=davidian-sk-blocklist_b address=185.192.36.0/22
-add list=davidian-sk-blocklist_b address=185.192.70.15/32
 add list=davidian-sk-blocklist_b address=185.192.70.182/32
 add list=davidian-sk-blocklist_b address=185.192.71.3/32
 add list=davidian-sk-blocklist_b address=185.192.71.6/32
 add list=davidian-sk-blocklist_b address=185.192.71.8/32
 add list=davidian-sk-blocklist_b address=185.192.71.61/32
 add list=davidian-sk-blocklist_b address=185.192.71.62/31
-add list=davidian-sk-blocklist_b address=185.192.71.64/28
+add list=davidian-sk-blocklist_b address=185.192.71.65/32
+add list=davidian-sk-blocklist_b address=185.192.71.66/32
+add list=davidian-sk-blocklist_b address=185.192.71.68/31
+add list=davidian-sk-blocklist_b address=185.192.71.70/32
+add list=davidian-sk-blocklist_b address=185.192.71.72/30
+add list=davidian-sk-blocklist_b address=185.192.71.77/32
 add list=davidian-sk-blocklist_b address=185.192.71.80/32
 add list=davidian-sk-blocklist_b address=185.192.71.102/31
-add list=davidian-sk-blocklist_b address=185.192.71.104/29
+add list=davidian-sk-blocklist_b address=185.192.71.104/30
+add list=davidian-sk-blocklist_b address=185.192.71.108/32
+add list=davidian-sk-blocklist_b address=185.192.71.110/31
 add list=davidian-sk-blocklist_b address=185.192.71.112/31
 add list=davidian-sk-blocklist_b address=185.192.71.114/32
 add list=davidian-sk-blocklist_b address=185.192.71.116/30
@@ -10104,7 +10130,6 @@ add list=davidian-sk-blocklist_b address=185.192.71.212/30
 add list=davidian-sk-blocklist_b address=185.192.71.216/29
 add list=davidian-sk-blocklist_b address=185.192.71.224/31
 add list=davidian-sk-blocklist_b address=185.192.71.235/32
-add list=davidian-sk-blocklist_b address=185.192.71.249/32
 add list=davidian-sk-blocklist_b address=185.192.71.250/32
 add list=davidian-sk-blocklist_b address=185.192.100.0/23
 add list=davidian-sk-blocklist_b address=185.192.103.0/24
@@ -10175,10 +10200,7 @@ add list=davidian-sk-blocklist_b address=185.198.240.98/32
 add list=davidian-sk-blocklist_b address=185.198.240.145/32
 add list=davidian-sk-blocklist_b address=185.198.240.147/32
 add list=davidian-sk-blocklist_b address=185.198.240.158/31
-add list=davidian-sk-blocklist_b address=185.198.240.160/30
-add list=davidian-sk-blocklist_b address=185.198.240.165/32
-add list=davidian-sk-blocklist_b address=185.198.240.166/31
-add list=davidian-sk-blocklist_b address=185.198.240.168/29
+add list=davidian-sk-blocklist_b address=185.198.240.160/28
 add list=davidian-sk-blocklist_b address=185.198.240.176/30
 add list=davidian-sk-blocklist_b address=185.198.240.180/31
 add list=davidian-sk-blocklist_b address=185.198.240.188/31
@@ -10209,6 +10231,7 @@ add list=davidian-sk-blocklist_b address=185.198.243.34/32
 add list=davidian-sk-blocklist_b address=185.198.243.37/32
 add list=davidian-sk-blocklist_b address=185.199.157.3/32
 add list=davidian-sk-blocklist_b address=185.199.157.6/32
+add list=davidian-sk-blocklist_b address=185.199.157.10/32
 add list=davidian-sk-blocklist_b address=185.199.157.12/32
 add list=davidian-sk-blocklist_b address=185.202.103.0/24
 add list=davidian-sk-blocklist_b address=185.203.239.189/32
@@ -10218,7 +10241,6 @@ add list=davidian-sk-blocklist_b address=185.207.107.130/32
 add list=davidian-sk-blocklist_b address=185.207.107.216/32
 add list=davidian-sk-blocklist_b address=185.212.240.0/22
 add list=davidian-sk-blocklist_b address=185.213.174.141/32
-add list=davidian-sk-blocklist_b address=185.213.175.92/32
 add list=davidian-sk-blocklist_b address=185.213.175.121/32
 add list=davidian-sk-blocklist_b address=185.214.169.10/32
 add list=davidian-sk-blocklist_b address=185.215.132.0/22
@@ -10453,7 +10475,6 @@ add list=davidian-sk-blocklist_b address=188.40.21.48/32
 add list=davidian-sk-blocklist_b address=188.40.82.22/32
 add list=davidian-sk-blocklist_b address=188.40.85.195/32
 add list=davidian-sk-blocklist_b address=188.43.204.45/32
-add list=davidian-sk-blocklist_b address=188.59.88.234/32
 add list=davidian-sk-blocklist_b address=188.68.36.28/32
 add list=davidian-sk-blocklist_b address=188.68.41.191/32
 add list=davidian-sk-blocklist_b address=188.68.49.235/32
@@ -10484,8 +10505,6 @@ add list=davidian-sk-blocklist_b address=188.213.202.16/28
 add list=davidian-sk-blocklist_b address=188.213.202.32/28
 add list=davidian-sk-blocklist_b address=188.213.202.48/30
 add list=davidian-sk-blocklist_b address=188.213.202.52/31
-add list=davidian-sk-blocklist_b address=188.213.202.64/32
-add list=davidian-sk-blocklist_b address=188.213.202.79/32
 add list=davidian-sk-blocklist_b address=188.213.202.81/32
 add list=davidian-sk-blocklist_b address=188.213.202.106/31
 add list=davidian-sk-blocklist_b address=188.213.202.108/32
@@ -10842,9 +10861,12 @@ add list=davidian-sk-blocklist_b address=193.164.150.245/32
 add list=davidian-sk-blocklist_b address=193.174.89.19/32
 add list=davidian-sk-blocklist_b address=193.176.29.5/32
 add list=davidian-sk-blocklist_b address=193.176.29.7/32
+add list=davidian-sk-blocklist_b address=193.176.29.9/32
+add list=davidian-sk-blocklist_b address=193.176.29.10/32
 add list=davidian-sk-blocklist_b address=193.176.29.13/32
 add list=davidian-sk-blocklist_b address=193.176.29.15/32
 add list=davidian-sk-blocklist_b address=193.176.29.23/32
+add list=davidian-sk-blocklist_b address=193.176.29.27/32
 add list=davidian-sk-blocklist_b address=193.176.31.149/32
 add list=davidian-sk-blocklist_b address=193.176.31.151/32
 add list=davidian-sk-blocklist_b address=193.176.31.152/31
@@ -10955,19 +10977,12 @@ add list=davidian-sk-blocklist_b address=194.26.69.0/24
 add list=davidian-sk-blocklist_b address=194.26.192.0/24
 add list=davidian-sk-blocklist_b address=194.31.8.12/32
 add list=davidian-sk-blocklist_b address=194.32.107.172/32
-add list=davidian-sk-blocklist_b address=194.32.120.50/31
+add list=davidian-sk-blocklist_b address=194.32.120.50/32
 add list=davidian-sk-blocklist_b address=194.32.120.53/32
-add list=davidian-sk-blocklist_b address=194.32.120.55/32
-add list=davidian-sk-blocklist_b address=194.32.120.57/32
-add list=davidian-sk-blocklist_b address=194.32.120.58/31
-add list=davidian-sk-blocklist_b address=194.32.120.62/32
-add list=davidian-sk-blocklist_b address=194.32.120.64/31
+add list=davidian-sk-blocklist_b address=194.32.120.58/32
+add list=davidian-sk-blocklist_b address=194.32.120.65/32
 add list=davidian-sk-blocklist_b address=194.32.120.66/32
-add list=davidian-sk-blocklist_b address=194.32.120.69/32
 add list=davidian-sk-blocklist_b address=194.32.120.71/32
-add list=davidian-sk-blocklist_b address=194.32.120.72/31
-add list=davidian-sk-blocklist_b address=194.32.120.76/30
-add list=davidian-sk-blocklist_b address=194.32.120.81/32
 add list=davidian-sk-blocklist_b address=194.32.120.151/32
 add list=davidian-sk-blocklist_b address=194.32.120.152/31
 add list=davidian-sk-blocklist_b address=194.32.120.157/32
@@ -10978,8 +10993,6 @@ add list=davidian-sk-blocklist_b address=194.32.120.170/31
 add list=davidian-sk-blocklist_b address=194.32.120.172/32
 add list=davidian-sk-blocklist_b address=194.38.20.0/22
 add list=davidian-sk-blocklist_b address=194.41.60.0/23
-add list=davidian-sk-blocklist_b address=194.50.16.73/32
-add list=davidian-sk-blocklist_b address=194.50.235.132/32
 add list=davidian-sk-blocklist_b address=194.53.137.42/32
 add list=davidian-sk-blocklist_b address=194.53.137.102/32
 add list=davidian-sk-blocklist_b address=194.53.137.156/32
@@ -11129,6 +11142,7 @@ add list=davidian-sk-blocklist_b address=196.203.231.220/32
 add list=davidian-sk-blocklist_b address=196.204.23.10/32
 add list=davidian-sk-blocklist_b address=196.216.1.0/24
 add list=davidian-sk-blocklist_b address=196.216.81.126/32
+add list=davidian-sk-blocklist_b address=196.219.63.22/32
 add list=davidian-sk-blocklist_b address=196.223.43.0/24
 add list=davidian-sk-blocklist_b address=196.244.192.5/32
 add list=davidian-sk-blocklist_b address=196.244.192.37/32
@@ -11451,6 +11465,7 @@ add list=davidian-sk-blocklist_b address=200.107.163.195/32
 add list=davidian-sk-blocklist_b address=200.119.141.114/32
 add list=davidian-sk-blocklist_b address=200.125.170.236/32
 add list=davidian-sk-blocklist_b address=200.138.46.117/32
+add list=davidian-sk-blocklist_b address=200.138.46.160/32
 add list=davidian-sk-blocklist_b address=200.138.46.223/32
 add list=davidian-sk-blocklist_b address=200.153.86.250/32
 add list=davidian-sk-blocklist_b address=200.155.66.2/32
@@ -11841,6 +11856,7 @@ add list=davidian-sk-blocklist_b address=205.169.39.20/32
 add list=davidian-sk-blocklist_b address=205.169.39.25/32
 add list=davidian-sk-blocklist_b address=205.169.39.26/32
 add list=davidian-sk-blocklist_b address=205.169.39.41/32
+add list=davidian-sk-blocklist_b address=205.169.39.43/32
 add list=davidian-sk-blocklist_b address=205.169.39.44/30
 add list=davidian-sk-blocklist_b address=205.169.39.48/32
 add list=davidian-sk-blocklist_b address=205.169.39.50/32
@@ -12288,7 +12304,6 @@ add list=davidian-sk-blocklist_b address=213.135.168.228/32
 add list=davidian-sk-blocklist_b address=213.139.212.31/32
 add list=davidian-sk-blocklist_b address=213.154.77.61/32
 add list=davidian-sk-blocklist_b address=213.154.80.51/32
-add list=davidian-sk-blocklist_b address=213.165.69.184/32
 add list=davidian-sk-blocklist_b address=213.166.84.35/32
 add list=davidian-sk-blocklist_b address=213.166.84.49/32
 add list=davidian-sk-blocklist_b address=213.166.84.50/32
@@ -12417,7 +12432,6 @@ add list=davidian-sk-blocklist_b address=216.73.161.140/31
 add list=davidian-sk-blocklist_b address=216.73.161.143/32
 add list=davidian-sk-blocklist_b address=216.73.161.144/32
 add list=davidian-sk-blocklist_b address=216.73.161.146/32
-add list=davidian-sk-blocklist_b address=216.73.161.151/32
 add list=davidian-sk-blocklist_b address=216.73.161.153/32
 add list=davidian-sk-blocklist_b address=216.73.161.155/32
 add list=davidian-sk-blocklist_b address=216.73.161.156/32
@@ -12879,7 +12893,6 @@ add list=davidian-sk-blocklist_b address=223.123.43.4/32
 add list=davidian-sk-blocklist_b address=223.123.73.75/32
 add list=davidian-sk-blocklist_b address=223.123.73.154/32
 add list=davidian-sk-blocklist_b address=223.123.73.174/32
-add list=davidian-sk-blocklist_b address=223.123.125.246/32
 add list=davidian-sk-blocklist_b address=223.155.16.0/24
 add list=davidian-sk-blocklist_b address=223.169.0.0/16
 add list=davidian-sk-blocklist_b address=223.197.153.135/32
