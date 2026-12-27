@@ -1260,7 +1260,6 @@ add list=davidian-sk-blocklist-out_a address=95.111.255.132/32
 add list=davidian-sk-blocklist-out_a address=95.129.80.0/21
 add list=davidian-sk-blocklist-out_a address=95.155.168.0/22
 add list=davidian-sk-blocklist-out_a address=95.155.174.0/23
-add list=davidian-sk-blocklist-out_a address=95.164.131.0/24
 add list=davidian-sk-blocklist-out_a address=95.164.162.0/24
 add list=davidian-sk-blocklist-out_a address=95.169.180.0/24
 add list=davidian-sk-blocklist-out_a address=95.255.158.96/32
